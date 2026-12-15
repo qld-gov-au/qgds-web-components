@@ -9,10 +9,11 @@
 .qgds-skip-links {
   inline-size: 100%;
   line-height: 1;
-  background-color: var(--qgds-color-background-shade, #003e96);
+  background-color: var(--qgds-color-background, #005eb8);
 
   &:focus-within {
     padding-block: 1.25rem;
+    border-block-end: 1px solid var(--qgds-color-border, #418fed);
   }
 
   a {

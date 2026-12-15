@@ -107,7 +107,7 @@ export class QGDSAccordion extends LitElement {
       >
         <summary class="summary">
           <span class="summary-text">${this.title}</span
-          ><qgds-icon class="summary-icon" icon-id="chevron-up" size="md"></qgds-icon>
+          ><qgds-icon class="summary-icon" icon-id="chevron-down" size="md"></qgds-icon>
         </summary>
         <div class="content">
           <slot></slot>
